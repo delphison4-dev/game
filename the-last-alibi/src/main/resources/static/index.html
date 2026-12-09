@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Last Alibi</title><link rel="stylesheet" href="/style.css"><script src="https://accounts.google.com/gsi/client" async defer></script></head>
+<body><main class="shell">
+<header class="top"><div class="brand"><span class="mark">✦</span> THE LAST <b>ALIBI</b></div><span class="tag">A multiplayer mystery game</span></header>
+<section id="login" class="panel hero">
+<div class="eyebrow">EVERYONE HAS A STORY. SOMEONE HAS A SECRET.</div><h1>Can you spot<br><em>the last alibi?</em></h1>
+<p>Gather your friends, uncover clues, question every story and find out who knows more than they're saying.</p>
+<div class="login-actions">
+<div id="g_id_onload" data-client_id="" data-callback="handleGoogle" data-auto_prompt="false"></div>
+<div id="googleButton"></div>
+<div class="or">OR CONTINUE AS A GUEST</div>
+<div class="guestrow"><input id="guestName" maxlength="20" placeholder="Choose a nickname"><button id="guestBtn" class="primary">Continue →</button></div>
+</div><small class="muted">Google sign-in requires the site owner to configure a Google OAuth client ID.</small>
+</section>
+<section id="home" class="panel hidden">
+<div class="eyebrow">WELCOME TO THE INVESTIGATION</div><h2>Ready to play, <span id="welcomeName">Player</span>?</h2>
+<div class="home-actions"><button id="createBtn" class="primary big">＋ Create a room</button><div class="joinrow"><input id="roomCode" placeholder="Enter room code" maxlength="6"><button id="joinBtn" class="secondary">Join room</button></div></div>
+<p class="muted">Create a private room, copy its invitation link and send it to your friends.</p>
+</section>
+<section id="room" class="panel hidden">
+<div class="roomhead"><div><div class="eyebrow">PRIVATE GAME ROOM</div><h2>Room <span id="roomCodeLabel"></span></h2></div><button id="leaveBtn" class="ghost">Leave</button></div>
+<div class="invite"><span id="inviteUrl"></span><button id="copyBtn" class="secondary">Copy invite link</button></div>
+<div class="roomgrid"><div><h3>Players <span id="playerCount" class="count"></span></h3><div id="players" class="players"></div><button id="startBtn" class="primary wide hidden">Start mystery →</button><p id="hostNote" class="muted"></p></div>
+<div class="storybox"><div class="eyebrow">THE CASE FILE</div><h3 id="mysteryTitle">The Gallery Clock</h3><p id="storyText">Waiting for the host to begin...</p><div id="phaseBadge" class="phase">LOBBY</div><div id="privateCard" class="private hidden"></div><div id="voteArea" class="hidden"><h4>Who do you suspect?</h4><div id="voteButtons"></div></div><div id="solution" class="solution hidden"></div></div></div>
+<div class="chatbox"><div class="chathead"><h3>Room chat</h3><span class="muted">Temporary · cleared when the game starts</span></div><div id="chatMessages" class="messages"></div><form id="chatForm" class="chatform"><input id="chatInput" maxlength="300" placeholder="Share a theory..."><button class="primary">Send</button></form></div>
+</section><div id="toast" class="toast"></div><footer>THE LAST ALIBI <span>·</span> Think carefully. Trust nobody too quickly.</footer>
+</main><script src="/app.js"></script></body></html>
